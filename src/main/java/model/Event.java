@@ -1,6 +1,5 @@
 package model;
 
-
 import java.time.LocalDateTime;
 
 public record Event(
@@ -9,6 +8,6 @@ public record Event(
         String description,
         String location,
         LocalDateTime startsAt,
+        int capacity,
         long whoAuthor
-) {
-}
+) { }
